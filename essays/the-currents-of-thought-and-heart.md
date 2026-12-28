@@ -32,4 +32,4 @@ You got that right, buddy! The fathers of philosophy understood that love is a f
 
 Philosophical reflections on love explore its transformative nature, its paradoxes, and its essence. Thinkers like Plato describe love as a journey toward beauty, while Sartre sees it as a union where "one and one are one." Nietzsche observes the mingling of madness and reason within love, whereas Rumi reminds us that lovers are forever united. Fromm distinguishes mature love as loving another for who they are, without demanding reciprocation. Yet even these profound thoughts fall short of capturing how we feel love for ourselves. Therefore, I charge you, brothers and sisters, to go out into the world and live, love, laugh. There is no greater honor than to guide yourself along the path to happiness. Till next time.
 
-~ *Memento Mori*
+~ *Docti*
