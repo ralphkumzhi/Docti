@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Docti — Literature &amp; Essays</title>
+    <link>https://ralphkumzhi.github.io/docti/</link>
+    <description>Notes on literature, quiet observation, and the written word.</description>
+    <language>en-us</language>
+    <item>
+      <title>On the Value of Slow Reading in a Hurried Decade</title>
+      <link>https://ralphkumzhi.github.io/docti/articles/slow-reading.html</link>
+      <guid>https://ralphkumzhi.github.io/docti/articles/slow-reading.html</guid>
+      <description>Why returning to long-form prose requires unlearning the reflexes of the scroll—and what we recover when we do.</description>
+      <pubDate>December 20, 2026</pubDate>
+    </item>
+    <item>
+      <title>Letters Kept in the Margins</title>
+      <link>https://ralphkumzhi.github.io/docti/articles/letters-in-the-margins.html</link>
+      <guid>https://ralphkumzhi.github.io/docti/articles/letters-in-the-margins.html</guid>
+      <description>A look at marginalia as a quiet dialogue between readers separated by years, cities, and temperament.</description>
+      <pubDate>December 8, 2026</pubDate>
+    </item>
+  </channel>
+</rss>

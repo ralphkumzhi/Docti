@@ -1,0 +1,36 @@
+name: Build Docti
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'essays/**'
+      - 'build.py'
+      - 'index.html'
+      - 'styles.css'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run build script
+        run: python build.py
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add articles/ index.html rss.xml
+          git diff --staged --quiet || git commit -m "chore: rebuild essays and RSS feed"
+          git push

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letters Kept in the Margins — Docti</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <meta name="theme-color" content="#141414" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Docti" />
+  <meta property="og:title" content="Letters Kept in the Margins" />
+  <meta property="og:description" content="A look at marginalia as a quiet dialogue between readers separated by years, cities, and temperament." />
+  <meta property="og:image" content="https://ralphkumzhi.github.io/docti/docti-logo.png" />
+  <meta property="og:url" content="https://ralphkumzhi.github.io/docti/articles/letters-in-the-margins.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Docti RSS Feed" href="https://ralphkumzhi.github.io/docti/rss.xml" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div id="progress-bar"></div>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="logo">
+        <img src="../docti-logo.png" alt="Docti" />
+      </a>
+      <nav>
+        <a href="../index.html#essays">Essays</a>
+        <a href="../about.html">About</a>
+        <a href="../index.html#subscribe">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="../index.html" class="back-link">&larr; Back to Essays</a>
+
+    <article>
+      <div class="article-header">
+        <div class="article-meta">December 8, 2026 &middot; 1 min read</div>
+        <h1>Letters Kept in the Margins</h1>
+      </div>
+
+      <div class="article-content">
+        <p>A used book with pencil notes is never truly secondhand. Every underline and question mark is a breadcrumb left by someone who paused where you paused.</p>
+        <h2>Marginalia as Conversation</h2>
+        <p>Even in disagreement, marginalia keeps a book alive across decades.</p>
+        <hr />
+        <p class="article-meta">Written by Frederick Ralph-Kumzhi &middot; Published on Docti</p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="subscribe">
+    <div class="container">
+      <p>Receive new essays directly in your inbox.</p>
+      <a href="../index.html#subscribe" class="subscribe-btn">Subscribe to Docti</a>
+      <p class="footer-links"><a href="../rss.xml">RSS Feed</a></p>
+      <p class="copyright">&copy; 2026 Docti. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('progress-bar').style.width = progress + '%';
+    });
+  </script>
+</body>
+</html>

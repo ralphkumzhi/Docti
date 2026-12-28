@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On the Value of Slow Reading in a Hurried Decade — Docti</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <meta name="theme-color" content="#141414" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Docti" />
+  <meta property="og:title" content="On the Value of Slow Reading in a Hurried Decade" />
+  <meta property="og:description" content="Why returning to long-form prose requires unlearning the reflexes of the scroll—and what we recover when we do." />
+  <meta property="og:image" content="https://ralphkumzhi.github.io/docti/docti-logo.png" />
+  <meta property="og:url" content="https://ralphkumzhi.github.io/docti/articles/slow-reading.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Docti RSS Feed" href="https://ralphkumzhi.github.io/docti/rss.xml" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div id="progress-bar"></div>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="logo">
+        <img src="../docti-logo.png" alt="Docti" />
+      </a>
+      <nav>
+        <a href="../index.html#essays">Essays</a>
+        <a href="../about.html">About</a>
+        <a href="../index.html#subscribe">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="../index.html" class="back-link">&larr; Back to Essays</a>
+
+    <article>
+      <div class="article-header">
+        <div class="article-meta">December 20, 2026 &middot; 1 min read</div>
+        <h1>On the Value of Slow Reading in a Hurried Decade</h1>
+      </div>
+
+      <div class="article-content">
+        <p>Most of what we read today arrives engineered for speed. Paragraphs shrink to a single sentence, bold text flags the takeaway before we reach it, and the bottom of the screen always promises something newer just beneath the fold.</p>
+        <p>Reading slowly feels almost rebellious by comparison. It asks for a quiet room, an unhurried posture, and the willingness to sit with an idea before deciding whether you agree with it.</p>
+        <blockquote>To read well is to lend a writer your silence for an hour, and to leave with a slightly larger vocabulary for your own thoughts.</blockquote>
+        <h2>What We Lose When We Skim</h2>
+        <p>When we skim, we collect facts and opinions, but we miss the architecture of an argument—the hesitation before a conclusion, the rhythm of a long sentence, the subtle turn of phrase that carries more weight than a headline ever could.</p>
+        <hr />
+        <p class="article-meta">Written by Frederick Ralph-Kumzhi &middot; Published on Docti</p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="subscribe">
+    <div class="container">
+      <p>Receive new essays directly in your inbox.</p>
+      <a href="../index.html#subscribe" class="subscribe-btn">Subscribe to Docti</a>
+      <p class="footer-links"><a href="../rss.xml">RSS Feed</a></p>
+      <p class="copyright">&copy; 2026 Docti. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('progress-bar').style.width = progress + '%';
+    });
+  </script>
+</body>
+</html>
