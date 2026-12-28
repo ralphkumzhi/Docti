@@ -142,6 +142,7 @@ def render_article_page(essay: dict) -> str:
       document.getElementById('progress-bar').style.width = progress + '%';
     }});
   </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "147962e973154cb98025b738e3c030cd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
